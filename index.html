@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ORA CODE ACADEMY - أكاديمية البرمجة المتطورة</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responseve.css">
+</head>
+<body>
+    <!-- الخلفية التفاعلية -->
+    <div class="background-elements">
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+        <div class="particles-container" id="particles"></div>
+    </div>
+    
+    <!-- الباركود في الخلفية -->
+    <div class="barcode-container">
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-number">01</div>
+    </div>
+    
+    <!-- موقع العملاء -->
+    <div id="client-site">
+        <!-- شريط التنقل -->
+        <nav class="navbar">
+            <div class="logo" onclick="window.location.href='index.html'">
+                <div class="logo-icon">O</div>
+                <div class="logo-text">
+                    <h1>ORA CODE</h1>
+                    <span>ACADEMY</span>
+                </div>
+            </div>
+            
+            <div class="nav-links">
+                <a href="index.html" class="nav-link active">الرئيسية</a>
+                <a href="courses.html" class="nav-link">الدورات</a>
+                <a href="story.html" class="nav-link">قصتنا</a>
+                <a href="contact.html" class="nav-link">اتصل بنا</a>
+            </div>
+            
+            <div class="nav-actions">
+                <button class="search-btn"><i class="fas fa-search"></i></button>
+                <button class="cta-button" onclick="window.location.href='contact.html'"><i class="fas fa-user-plus"></i> سجل الآن</button>
+            </div>
+        </nav>
+        
+        <!-- الصفحة الرئيسية -->
+        <div id="home-page" class="page active">
+            <section class="hero">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <i class="fas fa-rocket"></i> أكاديمية البرمجة الرائدة
+                    </div>
+                    <h2>انطلق في رحلة تعلم البرمجة مع ORA CODE</h2>
+                    <p>اكتشف عالم البرمجة من خلال دوراتنا المتطورة التي صممها خبراء الصناعة. سواء كنت مبتدئاً أو محترفاً، لدينا ما يناسبك لتطوير مهاراتك البرمجية والوصول إلى أهدافك المهنية.</p>
+                    <div class="hero-buttons">
+                        <button class="primary-btn" onclick="window.location.href='courses.html'"><i class="fas fa-play-circle"></i> ابدأ التعلم الآن</button>
+                        <button class="secondary-btn" onclick="window.location.href='contact.html'"><i class="fas fa-eye"></i> استعرض الدورات</button>
+                    </div>
+                    
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="30">0</div>
+                            <div class="stat-text">طالب مسجل</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="7">0</div>
+                            <div class="stat-text">دورة تدريبية</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="4">0</div>
+                            <div class="stat-text">سنوات خبرة</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="100">0</div>
+                            <div class="stat-text">% رضا العملاء</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="section">
+                <div class="section-title">
+                    <h2>لماذا تختار ORA CODE؟</h2>
+                    <p>نحن نقدم تجربة تعليمية فريدة تجمع بين الجودة والمرونة والدعم مستمر</p>
+                </div>
+                
+                <div class="cards-container">
+                    <div class="card">
+                        <div class="card-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <h3>منهجية متطورة</h3>
+                        <p>نقدم أحدث المنهجيات والتقنيات في مجال البرمجة وتطوير البرمجيات.</p>
+                        <a class="card-link">اكتشف المزيد <i class="fas fa-arrow-left"></i></a>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-icon"><i class="fas fa-laptop-code"></i></div>
+                        <h3>مشاريع عملية</h3>
+                        <p>طبق ما تتعلمه في مشاريع حقيقية تبني بها portfolio يظهر مهاراتك للعالم.</p>
+                        <a class="card-link">اكتشف المزيد <i class="fas fa-arrow-left"></i></a>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-icon"><i class="fas fa-users"></i></div>
+                        <h3>مجتمع داعم</h3>
+                        <p>انضم إلى مجتمع من المتعلمين والمطورين حيث تتبادل المعرفة والخبرات.</p>
+                        <a class="card-link">اكتشف المزيد <i class="fas fa-arrow-left"></i></a>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="section">
+                <div class="section-title">
+                    <h2>دوراتنا الأكثر طلباً</h2>
+                    <p>اختر من بين مجموعة واسعة من الدورات المصممة لتأهيلك لسوق العمل</p>
+                </div>
+                
+                <div class="courses-container">
+                    <div class="course-card" onclick="window.location.href='courses.html'">
+                        <div class="course-header">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <div class="course-content">
+                            <h3>Frontend Development</h3>
+                            <p>تعلم تطوير واجهات المستخدم باستخدام أحدث تقنيات HTML, CSS, و JavaScript.</p>
+                            <div class="course-meta">
+                                <span><i class="far fa-clock"></i> 10 أسابيع</span>
+                                <span><i class="fas fa-tags"></i> مبتدئ</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="course-card" onclick="window.location.href='courses.html'">
+                        <div class="course-header">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <div class="course-content">
+                            <h3>Backend Development</h3>
+                            <p>أتقن تطوير تطبيقات الخادم باستخدام Node.js، Python، وقواعد البيانات.</p>
+                            <div class="course-meta">
+                                <span><i class="far fa-clock"></i> 12 أسبوع</span>
+                                <span><i class="fas fa-tags"></i> متقدم</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="course-card" onclick="window.location.href='courses.html'">
+                        <div class="course-header">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <div class="course-content">
+                            <h3>Flutter Development</h3>
+                            <p>أنشئ تطبيقات جوال cross-platform باستخدام إطار عمل Flutter.</p>
+                            <div class="course-meta">
+                                <span><i class="far fa-clock"></i> 10 أسابيع</span>
+                                <span><i class="fas fa-tags"></i> متوسط</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div style="text-align: center; margin-top: 40px;">
+                    <button class="primary-btn" onclick="window.location.href='courses.html'"><i class="fas fa-book"></i> عرض جميع الدورات</button>
+                </div>
+            </section>
+        </div>
+        
+        <!-- الفوتر -->
+        <footer>
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>عن ORA CODE</h3>
+                    <p>أكاديمية ORA CODE هي منصة رائدة في مجال تعليم البرمجة وتطوير المهارات الرقمية، نهدف إلى تمكين الأفراد من دخول عالم التكنولوجيا بثقة.</p>
+                    <div class="footer-newsletter">
+                        <input type="email" placeholder="اشترك في النشرة البريدية">
+                        <button>اشترك</button>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>روابط سريعة</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><i class="fas fa-angle-left"></i> الرئيسية</a></li>
+                        <li><a href="courses.html"><i class="fas fa-angle-left"></i> الدورات</a></li>
+                        <li><a href="story.html"><i class="fas fa-angle-left"></i> قصتنا</a></li>
+                        <li><a href="contact.html"><i class="fas fa-angle-left"></i> اتصل بنا</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>الدورات</h3>
+                    <ul class="footer-links">
+                        <li><a href="courses.html"><i class="fas fa-angle-left"></i> Frontend Development</a></li>
+                        <li><a href="courses.html"><i class="fas fa-angle-left"></i> Backend Development</a></li>
+                        <li><a href="courses.html"><i class="fas fa-angle-left"></i> UI/UX Design</a></li>
+                        <li><a href="courses.html"><i class="fas fa-angle-left"></i> Flutter Development</a></li>
+                        <li><a href="courses.html"><i class="fas fa-angle-left"></i> Data Analysis</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>اتصل بنا</h3>
+                    <ul class="footer-links">
+                        <li><a href="contact.html"><i class="fas fa-map-marker-alt"></i> مصر - المنصورة - الدقهلية</a></li>
+                        <li><a href="contact.html"><i class="fas fa-phone"></i> 01500911076</a></li>
+                        <li><a href="contact.html"><i class="fas fa-envelope"></i> oracode224@gmail.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>© 2025 ORA CODE ACADEMY. جميع الحقوق محفوظة</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="particles.js"></script>
+    <script src="main.js"></script>
+    <script src="form.js"></script>
+    <script>
+        // تأثير العد المتزايد للإحصائيات
+        document.addEventListener('DOMContentLoaded', function() {
+            const counters = document.querySelectorAll('.stat-number');
+            const speed = 200;
+            
+            counters.forEach(counter => {
+                const target = parseInt(counter.getAttribute('data-target'));
+                let count = 0;
+                const increment = Math.ceil(target / speed);
+                
+                const updateCount = () => {
+                    if (count < target) {
+                        count += increment;
+                        if (count > target) count = target;
+                        
+                        if (counter.getAttribute('data-target') === "98") {
+                            counter.innerText = count + "%";
+                        } else {
+                            counter.innerText = count;
+                        }
+                        
+                        setTimeout(updateCount, 10);
+                    }
+                };
+                
+                // بدء العد عند ظهور العنصر في الشاشة
+                const observer = new IntersectionObserver(entries => {
+                    if (entries[0].isIntersecting) {
+                        updateCount();
+                    }
+                }, { threshold: 0.5 });
+                
+                observer.observe(counter);
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قصتنا - ORA CODE ACADEMY</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responseve.css">
+</head>
+<body>
+    <!-- الخلفية التفاعلية -->
+    <div class="background-elements">
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+        <div class="particles-container" id="particles"></div>
+    </div>
+    
+    <!-- الباركود في الخلفية -->
+    <div class="barcode-container">
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-number">03</div>
+    </div>
+    
+    <!-- موقع العملاء -->
+    <div id="client-site">
+        <!-- شريط التنقل -->
+        <nav class="navbar">
+            <div class="logo" onclick="window.location.href='index.html'">
+                <div class="logo-icon">O</div>
+                <div class="logo-text">
+                    <h1>ORA CODE</h1>
+                    <span>ACADEMY</span>
+                </div>
+            </div>
+            
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">الرئيسية</a>
+                <a href="courses.html" class="nav-link">الدورات</a>
+                <a href="story.html" class="nav-link active">قصتنا</a>
+                <a href="contact.html" class="nav-link">اتصل بنا</a>
+            </div>
+            
+            <div class="nav-actions">
+                <button class="search-btn"><i class="fas fa-search"></i></button>
+                <button class="cta-button" onclick="window.location.href='contact.html'"><i class="fas fa-user-plus"></i> سجل الآن</button>
+            </div>
+        </nav>
+        
+        <!-- صفحة قصة التأسيس -->
+        <div id="story-page" class="page active">
+            <section class="hero">
+                <div class="hero-content">
+                    <h2>قصتنا</h2>
+                    <p>رؤية ORA CODE: بناء عائلة من المبرمجين المتميزين</p>
+                </div>
+            </section>
+            
+            <section class="section">
+                <div class="section-title">
+                    <h2>رحلة ORA CODE</h2>
+                    <p>من الفكرة إلى تأسيس أول أكاديمية تعاونية للبرمجة في عام 2025</p>
+                </div>
+                
+                <div class="story-container">
+                    <div class="story-card animate-on-scroll">
+                        <div class="story-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <div class="story-content">
+                            <h3>بداية الرؤية (2025)</h3>
+                            <p>بدأت رحلة ORA CODE بفكرة طموحة في بداية عام 2025، حيث لاحظ المؤسسون الحاجة الماسة لمجتمع تعاوني حقيقي في مجال البرمجة. كان الهدف إنشاء أكاديمية لا تركز فقط على التعليم التقني، بل على بناء عائلة من المبرمجين المتميزين الذين يدعمون بعضهم البعض.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="story-card animate-on-scroll">
+                        <div class="story-icon">
+                            <i class="fas fa-hands-helping"></i>
+                        </div>
+                        <div class="story-content">
+                            <h3>الفكرة التعاونية</h3>
+                            <p>نؤمن في ORA CODE أن قوة البرمجة تكمن في التعاون وتبادل الخبرات. لذلك صممنا نموذجاً تعليمياً فريداً يجمع بين التعليم عالي الجودة وبناء مجتمع متعاون. نحن لا نعلمك البرمجة فقط، بل نعلمك كيف تكون جزءاً من عائلة تقنية تدعم بعضها لتحقيق النجاح الجماعي.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="story-card animate-on-scroll">
+                        <div class="story-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="story-content">
+                            <h3>بناء العائلة</h3>
+                            <p>نسعى لإنشاء أكبر عائلة من المبرمجين المتميزين في المنطقة، حيث يصبح كل خريج لدينا جزءاً من شبكة دعم مستمرة. نؤمن بأن نجاح طالب واحد هو نجاح للجميع، لذلك نعمل على توفير بيئة تشجع على التعاون وتبادل الخبرات بين جميع الأعضاء.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="story-card animate-on-scroll">
+                        <div class="story-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <div class="story-content">
+                            <h3>رؤية المستقبل</h3>
+                            <p>بحلول عام 2030، نتطلع لأن تكون ORA CODE أكبر مجتمع تعاوني للمبرمجين في المنطقة، حيث يضم آلاف المبرمجين المتميزين الذين يشكلون معاً قوة تقنية هائلة. نعمل على تطوير منصات ومساحات تعاونية مبتكرة لضمان استمرارية التواصل ودعم جميع أعضاء العائلة.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+        
+        <!-- الفوتر -->
+        <footer>
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>عن ORA CODE</h3>
+                    <p>أكاديمية ORA CODE هي منصة رائدة في مجال تعليم البرمجة وتطوير المهارات الرقمية، نهدف إلى تمكين الأفراد من دخول عالم التكنولوجيا بثقة.</p>
+                    <div class="footer-newsletter">
+                        <input type="email" placeholder="اشترك في النشرة البريدية">
+                        <button>اشترك</button>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>روابط سريعة</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><i class="fas fa-angle-left"></i> الرئيسية</a></li>
+                        <li><a href="courses.html"><i class="fas fa-angle-left"></i> الدورات</a></li>
+                        <li><a href="story.html"><i class="fas fa-angle-left"></i> قصتنا</a></li>
+                        <li><a href="contact.html"><i class="fas fa-angle-left"></i> اتصل بنا</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>الدورات</h3>
+                    <ul class="footer-links">
+                        <li><a href="courses.html"><i class="fas fa-angle-left"></i> Frontend Development</a></li>
+                        <li><a href="courses.html"><i class="fas fa-angle-left"></i> Backend Development</a></li>
+                        <li><a href="courses.html"><i class="fas fa-angle-left"></i> UI/UX Design</a></li>
+                        <li><a href="courses.html"><i class="fas fa-angle-left"></i> Flutter Development</a></li>
+                        <li><a href="courses.html"><i class="fas fa-angle-left"></i> Data Analysis</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>اتصل بنا</h3>
+                    <ul class="footer-links">
+                        <li><a href="contact.html"><i class="fas fa-map-marker-alt"></i> مصر - المنصورة - الدقهلية</a></li>
+                        <li><a href="contact.html"><i class="fas fa-phone"></i> 01500911076</a></li>
+                        <li><a href="contact.html"><i class="fas fa-envelope"></i> oracode224@gmail.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>© 2025 ORA CODE ACADEMY. جميع الحقوق محفوظة</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="particles.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اتصل بنا - ORA CODE ACADEMY</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responseve.css">
+</head>
+<body>
+    <!-- الخلفية التفاعلية -->
+    <div class="background-elements">
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+        <div class="particles-container" id="particles"></div>
+    </div>
+    
+    <!-- الباركود في الخلفية -->
+    <div class="barcode-container">
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+        <div class="barcode-line"></div>
+    </div>
+    
+    <!-- موقع العملاء -->
+    <div id="client-site">
+        <!-- شريط التنقل -->
+        <nav class="navbar">
+            <div class="logo" onclick="window.location.href='index.html'">
+                <div class="logo-icon">O</div>
+                <div class="logo-text">
+                    <h1>ORA CODE</h1>
+                    <span>ACADEMY</span>
+                </div>
+            </div>
+            
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">الرئيسية</a>
+                <a href="courses.html" class="nav-link">الدورات</a>
+                <a href="story.html" class="nav-link">قصتنا</a>
+                <a href="contact.html" class="nav-link active">اتصل بنا</a>
+            </div>
+            
+            <div class="nav-actions">
+                <button class="search-btn"><i class="fas fa-search"></i></button>
+                <button class="cta-button" onclick="window.location.href='contact.html'"><i class="fas fa-user-plus"></i> سجل الآن</button>
+            </div>
+        </nav>
+        
+        <!-- صفحة الاتصال -->
+        <div id="contact-page" class="page active">
+            <section class="hero">
+                <div class="hero-content">
+                    <h2>اتصل بنا</h2>
+                    <p>نحن هنا للإجابة على جميع استفساراتك ومساعدتك في بدء رحلتك التعليمية</p>
+                </div>
+            </section>
+            
+            <section class="section">
+                <div class="section-title">
+                    <h2>تواصل معنا</h2>
+                    <p>اختر طريقة التواصل التي تناسبك وسنكون سعداء بمساعدتك</p>
+                </div>
+                
+                <div class="cards-container">
+                    <div class="card animate-on-scroll">
+                        <div class="card-icon"><i class="fas fa-envelope"></i></div>
+                        <h3>البريد الإلكتروني</h3>
+                        <p>ارسل لنا رسالة وسنرد عليك في غضون 24 ساعة</p>
+                        <a class="card-link">oracode224@gmail.com <i class="fas fa-arrow-left"></i></a>
+                    </div>
+                    
+                    <div class="card animate-on-scroll">
+                        <div class="card-icon"><i class="fas fa-phone"></i></div>
+                        <h3>الهاتف</h3>
+                        <p>اتصل بنا خلال ساعات العمل من الأحد إلى الخميس</p>
+                        <a class="card-link">01515694821 <i class="fas fa-arrow-left"></i></a>
+                    </div>
+                    
+                    <div class="card animate-on-scroll">
+                        <div class="card-icon"><i class="fab fa-whatsapp"></i></div>
+                        <h3>الواتساب</h3>
+                        <p>تواصل معنا عبر الواتساب للرد الفوري</p>
+                        <a href="https://wa.me/201515694821" target="_blank" class="card-link whatsapp-link">
+                            ابدأ محادثة <i class="fas fa-arrow-left"></i>
+                        </a>
+                    </div>
+                    
+                    <div class="card animate-on-scroll">
+                        <div class="card-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <h3>المقر الرئيسي</h3>
+                        <p>زورنا في مقرنا الرئيسي في المنصورة، الدقهلية</p>
+                        <a class="card-link">مصر - المنصورة - الدقهلية <i class="fas fa-arrow-left"></i></a>
+                    </div>
+                </div>
+                
+                <div class="contact-form" style="margin-top: 60px;">
+                    <h3 style="text-align: center; margin-bottom: 30px;">أرسل لنا رسالة</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">الاسم الكامل</label>
+                            <input type="text" id="name" class="form-control" placeholder="أدخل اسمك الكامل" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">البريد الإلكتروني</label>
+                            <input type="email" id="email" class="form-control" placeholder="أدخل بريدك الإلكتروني" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">الموضوع</label>
+                            <input type="text" id="subject" class="form-control" placeholder="موضوع الرسالة" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">الرسالة</label>
+                            <textarea id="message" class="form-control" placeholder="أدخل رسالتك هنا" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">إرسال الرسالة</button>
+                    </form>
+                </div>
+            </section>
+        </div>
+        
+        <!-- الفوتر -->
+        <footer>
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>عن ORA CODE</h3>
+                    <p>أكاديمية ORA CODE هي منصة رائدة في مجال تعليم البرمجة وتطوير المهارات الرقمية، نهدف إلى تمكين الأفراد من دخول عالم التكنولوجيا بثقة.</p>
+                    <div class="footer-newsletter">
+                        <input type="email" placeholder="اشترك في النشرة البريدية">
+                        <button>اشترك</button>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>روابط سريعة</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><i class="fas fa-angle-left"></i> الرئيسية</a></li>
+                        <li><a href="courses.html"><i class="fas fa-angle-left"></i> الدورات</a></li>
+                        <li><a href="story.html"><i class="fas fa-angle-left"></i> قصتنا</a></li>
+                        <li><a href="contact.html"><i class="fas fa-angle-left"></i> اتصل بنا</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>الدورات</h3>
+                    <ul class="footer-links">
+                        <li><a href="courses.html"><i class="fas fa-angle-left"></i> Frontend Development</a></li>
+                        <li><a href="courses.html"><i class="fas fa-angle-left"></i> Backend Development</a></li>
+                        <li><a href="courses.html"><i class="fas fa-angle-left"></i> UI/UX Design</a></li>
+                        <li><a href="courses.html"><i class="fas fa-angle-left"></i> Flutter Development</a></li>
+                        <li><a href="courses.html"><i class="fas fa-angle-left"></i> Data Analysis</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>اتصل بنا</h3>
+                    <ul class="footer-links">
+                        <li><a href="contact.html"><i class="fas fa-map-marker-alt"></i> مصر - المنصورة - الدقهلية</a></li>
+                        <li><a href="tel:01515694821"><i class="fas fa-phone"></i> 01515694821</a></li>
+                        <li><a href="https://wa.me/201151569482" target="_blank"><i class="fab fa-whatsapp"></i> الواتساب</a></li>
+                        <li><a href="mailto:oracode224@gmail.com"><i class="fas fa-envelope"></i> oracode224@gmail.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>© 2025 ORA CODE ACADEMY. جميع الحقوق محفوظة</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="particles.js"></script>
+    <script src="main.js"></script>
+    <script src="form.js"></script>
+</body>
+</html>
